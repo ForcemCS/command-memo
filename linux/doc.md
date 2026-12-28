@@ -63,3 +63,7 @@ find /var/local/ -maxdepth 1 -type d -name 'game-log-4*' -exec rm -rf -- {} +
 ```
 sudo du   -xhd1  /var    2>/dev/null   |sort -h
 ```
+查看根目录下占用最大的目录
+```
+du -h --max-depth=1 -x / 2>/dev/null | sort -hr
+```
